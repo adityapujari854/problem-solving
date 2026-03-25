@@ -1,1 +1,1 @@
-Problem Solving - [www.problemsolving.live](https://adityapujari854.github.io/problem-solving/)
+Problem Solving Website - [https://adityapujari854.github.io/problem-solving](https://adityapujari854.github.io/problem-solving)
